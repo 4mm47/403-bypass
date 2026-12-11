@@ -37,7 +37,7 @@ Clone the repository or copy the script directly.
 
 ```bash
 git clone https://github.com/4mm47/403-bypass.git
-cd 403-bypass-Expanded
+cd 403-bypass
 chmod +x 403-bypass.sh
 ```
 
